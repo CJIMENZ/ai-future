@@ -126,6 +126,13 @@ h1 span { color: var(--accent); }
 
 .film-copy p { color: var(--accent); font-size: .94rem; font-weight: 650; }
 
+.film-canvas { display: flex; flex-direction: column; }
+.film-canvas .watch { height: auto; flex: 1; }
+.film-canvas .poster img { object-fit: contain; }
+.film-context { padding: .9rem .1rem 0; color: var(--muted); font-size: .94rem; }
+.film-links { display: flex; flex-wrap: wrap; gap: .1rem 1.25rem; margin-top: .35rem; }
+.film-links a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; text-underline-offset: .2em; }
+
 .footer {
   display: flex;
   flex-wrap: wrap;
