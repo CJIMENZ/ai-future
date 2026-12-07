@@ -51,6 +51,7 @@ h1 span { color: var(--accent); }
 }
 
 .film { min-width: 0; }
+#building-with-calcifer-canvas { align-self: start; }
 
 .watch {
   display: flex;
